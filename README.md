@@ -1,14 +1,14 @@
-# Spreadsheet Formula That Saves an Hour
+# Spreadsheet Formula — Messy Column to Sorted Unique List
 
-![make.fun](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684.svg)
-![rank](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/ukyo9k/spreadsheet-formula-dec15/rank.svg)
-![reward](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/ukyo9k/spreadsheet-formula-dec15/reward.svg)
+[![make.fun · u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684.svg)](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![rank](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/ukyo9k/spreadsheet-formula-dec15/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![reward](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/ukyo9k/spreadsheet-formula-dec15/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
 
-Bounty: https://make.fun/c/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684
+Entry for the make.fun bounty "One spreadsheet formula that saves an hour":
+https://make.fun/bounty/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684
 
-## Entry
+## Entry text
 
-```text
 Google Sheets: messy column -> sorted unique list
 
 Paste in C2:
@@ -24,13 +24,18 @@ Error checklist:
 - UNIQUE is case-sensitive: "Ana"/"ana" both survive (wrap TRIM in LOWER(...) if unwanted); text "123" vs number 123 stay separate.
 - TRIM collapses inner double spaces ("A  B"->"A B"): skip codes where spacing counts.
 - Rows past 1000 are missed; a footer inside the range gets listed. Resize to fit.
-- TRIM textifies numbers/dates: text lists only, not amounts to sum.```
+- TRIM textifies numbers/dates: text lists only, not amounts to sum.
 
 ## Run
 
 ```sh
 python3 main.py
-cat /output/entry.txt
 ```
 
-`main.py` validates the entry is 1-1000 characters and writes it as UTF-8 to `/output/entry.txt`.
+This validates the entry text (1–1000 characters, not whitespace-only),
+creates `/output` if needed, and writes the entry as UTF-8 to
+`/output/entry.txt` (963 characters).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
